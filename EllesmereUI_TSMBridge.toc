@@ -1,0 +1,14 @@
+## Interface: 16001
+## AllowLoadGameType: camelot
+## Title: |cff0cd29fEllesmereUI|r TSM Bridge
+## Category: |cff0cd29fEllesmere|rUI
+## Group: EllesmereUI
+## IconTexture: Interface\AddOns\EllesmereUI\media\eg-logo.tga
+## Notes: TradeSkillMaster prices for Forever Essentials Loot Feed and Junk Items.
+## Version: 1.1.0
+## X-License: MIT
+## Dependencies: EllesmereUIForeverEssentials, TradeSkillMaster
+## SavedVariables: EllesmereUI_TSMBridgeDB
+
+Pricing.lua
+Core.lua
